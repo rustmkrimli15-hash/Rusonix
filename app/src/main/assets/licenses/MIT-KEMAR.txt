@@ -1,0 +1,8 @@
+MIT KEMAR normal-pinna head-related impulse responses
+Copyright 1994 MIT Media Laboratory.
+Measurements by Bill Gardner and Keith Martin, MIT Media Laboratory.
+https://sound.media.mit.edu/resources/KEMAR.html
+
+The measurements are provided without restrictions on use provided
+the authors are cited when used in a research or commercial application.
+Rusonix redistributes a resampled/interpolated and shortened HRIR table.

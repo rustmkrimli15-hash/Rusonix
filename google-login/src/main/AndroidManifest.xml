@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <permission android:name="dev.rusonix.google.CONNECT" android:protectionLevel="signature" />
+    <queries><package android:name="dev.rusonix.app" /></queries>
+    <application android:allowBackup="false" android:usesCleartextTraffic="false" android:label="Rusonix Google sign-in" android:theme="@android:style/Theme.Material.NoActionBar">
+        <activity android:name=".ConnectActivity" android:label="Sign in with Google" android:exported="true" android:permission="dev.rusonix.google.CONNECT"/>
+    </application>
+</manifest>

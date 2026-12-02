@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Rusonix</string>
+    <style name="Theme.Rusonix" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#151124</item>
+        <item name="android:statusBarColor">#151124</item>
+        <item name="android:navigationBarColor">#151124</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
